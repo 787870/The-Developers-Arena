@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vs/
+.vscode/
+.ipynb_checkpoints/
+mlruns/
+*.log
+.DS_Store
