@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/94a49933-cae5-4a5f-a0b4-30d46940814d" /># Real Estate Price Prediction System (Month 6 Capstone)
+## Real Estate Price Prediction System (Month 6 Capstone)
 
 An end-to-end machine learning pipeline featuring a FastAPI inference service, Streamlit dashboard, Docker containerization, and Prometheus metrics for real estate price estimation in Indian Rupees (₹).
 
